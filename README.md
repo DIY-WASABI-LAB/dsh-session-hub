@@ -1,6 +1,10 @@
 # 会话互通（Session Hub）
 
 > **官网：https://jiemoai.work/ — 芥末实验室出品**
+>
+> **GitHub 仓库**：https://github.com/DIY-WASABI-LAB/dsh-session-hub · **Release v0.2.1**：https://github.com/DIY-WASABI-LAB/dsh-session-hub/releases/tag/v0.2.1
+>
+> 从 GitHub 安装：`dsh plugin --profile <profile> add github:DIY-WASABI-LAB/dsh-session-hub`
 
 English summary: Official site: https://jiemoai.work/ (Jiemo Lab). Session Hub lets sessions message each other inside renameable workspaces. Every DSH workspace contributes one workspace-backed hub workspace, and you can create, rename, and delete custom workspaces. A session can join several workspaces at once; expand a workspace to see its joined members and add sessions from other workspaces. Members receive the `session_hub` tool and a shared coordination prompt. Incoming messages wake the recipient through its normal turn, so they can consume model tokens. Each workspace has a Pause/Resume control. Selected sets, custom workspace names, pause states, and a small message history are stored through DSH's storage domain; disabling the plugin removes its tool, prompt, and UI, while saved records remain on disk. Each receiving session keeps only its newest `peerContextLimit` (default 3) agent-to-agent messages in the model-visible context; older ones are shadowed before the next step without generating a summary, while raw session history remains append-only.
 

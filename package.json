@@ -2,9 +2,30 @@
   "name": "@local/dsh-session-hub",
   "version": "0.2.1",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE.txt",
   "type": "module",
   "homepage": "https://jiemoai.work/",
-  "author": "芥末实验室",
+  "author": {
+    "name": "芥末实验室 (Jiemo Lab)",
+    "url": "https://jiemoai.work/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DIY-WASABI-LAB/dsh-session-hub.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DIY-WASABI-LAB/dsh-session-hub/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "session-hub",
+    "session",
+    "workspace",
+    "multi-agent",
+    "coordination"
+  ],
   "description": "Official site: https://jiemoai.work/ (Jiemo Lab) — Session Hub lets sessions join multiple renameable workspaces and message each other across them.",
   "exports": {
     ".": "./index.js",
@@ -19,7 +40,8 @@
     "cordis.patch.yml",
     "locale/*.json",
     "icon.png",
-    "README.md"
+    "README.md",
+    "LICENSE.txt"
   ],
   "scripts": {
     "test": "node test/session-hub.test.mjs"
