@@ -1,0 +1,42 @@
+{
+  "name": "@local/dsh-session-hub",
+  "version": "0.2.1",
+  "private": true,
+  "type": "module",
+  "homepage": "https://jiemoai.work/",
+  "author": "芥末实验室",
+  "description": "Official site: https://jiemoai.work/ (Jiemo Lab) — Session Hub lets sessions join multiple renameable workspaces and message each other across them.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png"
+  },
+  "files": [
+    "index.js",
+    "peer-context.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.png",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test/session-hub.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-ui-context-menu",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

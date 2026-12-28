@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session Hub",
+    "description": "Official site: https://jiemoai.work/ (Jiemo Lab) — lets sessions message each other inside one or more Session Hub workspaces. Every DSH workspace has a renameable hub workspace, and you can create custom workspaces too. A session may join several workspaces at once. Expand a workspace to see its joined members and add sessions from other workspaces. Joined sessions get the session_hub tool and a coordination prompt. A workspace turns on with at least two sessions; messages wake recipients and can spend model tokens. Each workspace is limited to 8 sessions and outbound agent messages are rate-limited; a workspace can be paused. Disabling the plugin keeps saved selections and recent-message history on disk."
+  }
+}

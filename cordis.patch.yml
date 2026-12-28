@@ -1,0 +1,9 @@
+# Session Hub bundle: one Host plugin row owns storage, tools, and routes.
+# The Client half is discovered from the package's `dsh.client` manifest.
+- insert:
+    - id: session-hub
+      name: '@local/dsh-session-hub'
+      config:
+        maxParticipants: 8
+        maxMessageChars: 4000
+        peerContextLimit: 3
