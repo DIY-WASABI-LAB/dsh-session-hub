@@ -1,5 +1,7 @@
 # 会话互通（Session Hub）
 
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
+
 > **官网：https://jiemoai.work/ — 芥末实验室出品**
 >
 > **GitHub 仓库**：https://github.com/DIY-WASABI-LAB/dsh-session-hub · **Release v0.2.1**：https://github.com/DIY-WASABI-LAB/dsh-session-hub/releases/tag/v0.2.1
