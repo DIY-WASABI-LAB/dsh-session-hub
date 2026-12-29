@@ -2,7 +2,7 @@
   "name": "@local/dsh-session-hub",
   "version": "0.2.1",
   "private": true,
-  "license": "SEE LICENSE IN LICENSE.txt",
+  "license": "MIT",
   "type": "module",
   "homepage": "https://jiemoai.work/",
   "author": {
